@@ -39,6 +39,8 @@ namespace ContentApi.Services
                 return cachedPosts;
             }
 
+
+
             // Cache miss: Load from source (local files in this example)
             var posts = new List<Post>();
             var contentPath = Path.Combine(Directory.GetCurrentDirectory(), ContentDirectory);
